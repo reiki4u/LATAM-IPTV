@@ -2,7 +2,7 @@
 
 Bienvenido al Repositorio comunitario para actualizar EPG Y LISTAS FREE de canales IPTV Latinos
 
-🎈Experiencia de visualización en directo, canales en 480p/720p/1080p fluida y casi perfecta🎈
+🎈Experiencia de visualización en directo, canales en 480p/576/720p/1080p fluida y casi perfecta🎈
 
 ##**Lo que SI encontrarás:**
 
