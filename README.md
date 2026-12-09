@@ -4,7 +4,7 @@ Bienvenido al Repositorio comunitario para actualizar EPG Y LISTAS FREE de canal
 
 🎈Experiencia de visualización en directo, canales en 480p/576/720p/1080p fluida y casi perfecta🎈
 
-##**Lo que SI encontrarás:**
+## **Lo que SI encontrarás:**
 
 -Biblioteca de iconos para canales IPTV
 -Lista con canales IPTV FREE en Japonés/Español/Latino
@@ -14,7 +14,7 @@ Bienvenido al Repositorio comunitario para actualizar EPG Y LISTAS FREE de canal
 -Las listas de reproducción contienen logos de los canales oficiales y otros creados por la comunidad hosteados publicamente.
 -Actualizaciones automáticas y posibilidad de respaldo a simple notificación.
 
-##**Lo que NO encontrarás aquí:**
+## **Lo que NO encontrarás aquí:**
 
 -Este proyecto NO ofrece transmisiones en vivo de pago; si crees que alguna transmisión inclumple esto puedes mandar tu notificación para retirarla del sitio.
 
@@ -26,7 +26,7 @@ Bienvenido al Repositorio comunitario para actualizar EPG Y LISTAS FREE de canal
 
 -Por favor, realice cualquier trámite relacionado a través de los canales oficiales.
 
-##📖**Instrucciones**
+## 📖**Instrucciones**
 Si no cuentas con una suscripción a IPTV, puedes utilizar nuestra URL para ver TV en Streaming.
 
 Sólo basta copiarla y pegarla en la aplicación instalada en tu computadora, smartphone o App para IPTV instalada en tu televisor.
