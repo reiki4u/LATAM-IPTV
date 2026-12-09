@@ -1,66 +1,5 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261208">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261209">
 <channel id="adult_swim_bolivia"><display-name>Canal Adult Swim (Bolivia)</display-name></channel>
-<programme start="20261208043500 +0000" stop="20261208050100 +0000" channel="adult_swim_bolivia"><title lang="es">Rick And Morty</title></programme>
-<programme start="20261208050100 +0000" stop="20261208052500 +0000" channel="adult_swim_bolivia"><title lang="es">Rick And Morty</title></programme>
-<programme start="20261208052500 +0000" stop="20261208054700 +0000" channel="adult_swim_bolivia"><title lang="es">President Curtis</title></programme>
-<programme start="20261208054700 +0000" stop="20261208060100 +0000" channel="adult_swim_bolivia"><title lang="es">Smiling Friends</title></programme>
-<programme start="20261208060100 +0000" stop="20261208061500 +0000" channel="adult_swim_bolivia"><title lang="es">Smiling Friends</title></programme>
-<programme start="20261208061500 +0000" stop="20261208064000 +0000" channel="adult_swim_bolivia"><title lang="es">Harley Quinn</title></programme>
-<programme start="20261208064000 +0000" stop="20261208070600 +0000" channel="adult_swim_bolivia"><title lang="es">Creature Commandos</title></programme>
-<programme start="20261208070600 +0000" stop="20261208073200 +0000" channel="adult_swim_bolivia"><title lang="es">Black Clover</title></programme>
-<programme start="20261208073200 +0000" stop="20261208074400 +0000" channel="adult_swim_bolivia"><title lang="es">Robot chicken</title></programme>
-<programme start="20261208074400 +0000" stop="20261208075800 +0000" channel="adult_swim_bolivia"><title lang="es">Robot chicken</title></programme>
-<programme start="20261208075800 +0000" stop="20261208082200 +0000" channel="adult_swim_bolivia"><title lang="es">Rick And Morty</title></programme>
-<programme start="20261208082200 +0000" stop="20261208084400 +0000" channel="adult_swim_bolivia"><title lang="es">Rick And Morty</title></programme>
-<programme start="20261208084400 +0000" stop="20261208090800 +0000" channel="adult_swim_bolivia"><title lang="es">Common Side Effects</title></programme>
-<programme start="20261208090800 +0000" stop="20261208092200 +0000" channel="adult_swim_bolivia"><title lang="es">Smiling Friends</title></programme>
-<programme start="20261208092200 +0000" stop="20261208093400 +0000" channel="adult_swim_bolivia"><title lang="es">Smiling Friends</title></programme>
-<programme start="20261208093400 +0000" stop="20261208100000 +0000" channel="adult_swim_bolivia"><title lang="es">Bravest Warriors</title></programme>
-<programme start="20261208100000 +0000" stop="20261208102400 +0000" channel="adult_swim_bolivia"><title lang="es">Teen titans</title></programme>
-<programme start="20261208102400 +0000" stop="20261208104800 +0000" channel="adult_swim_bolivia"><title lang="es">Teen titans</title></programme>
-<programme start="20261208104800 +0000" stop="20261208111000 +0000" channel="adult_swim_bolivia"><title lang="es">Justicia joven</title></programme>
-<programme start="20261208111000 +0000" stop="20261208113400 +0000" channel="adult_swim_bolivia"><title lang="es">Justicia joven</title></programme>
-<programme start="20261208113400 +0000" stop="20261208120000 +0000" channel="adult_swim_bolivia"><title lang="es">Naruto</title></programme>
-<programme start="20261208120000 +0000" stop="20261208122600 +0000" channel="adult_swim_bolivia"><title lang="es">Naruto</title></programme>
-<programme start="20261208122600 +0000" stop="20261208125300 +0000" channel="adult_swim_bolivia"><title lang="es">Naruto</title></programme>
-<programme start="20261208125300 +0000" stop="20261208132000 +0000" channel="adult_swim_bolivia"><title lang="es">Beware the Batman</title></programme>
-<programme start="20261208132000 +0000" stop="20261208134700 +0000" channel="adult_swim_bolivia"><title lang="es">Batman The Animated Series</title></programme>
-<programme start="20261208134700 +0000" stop="20261208141200 +0000" channel="adult_swim_bolivia"><title lang="es">Batman The Brave and the Bold</title></programme>
-<programme start="20261208141200 +0000" stop="20261208143900 +0000" channel="adult_swim_bolivia"><title lang="es">Justice League</title></programme>
-<programme start="20261208143900 +0000" stop="20261208150500 +0000" channel="adult_swim_bolivia"><title lang="es">Bravest Warriors</title></programme>
-<programme start="20261208150500 +0000" stop="20261208153100 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Daima</title></programme>
-<programme start="20261208153100 +0000" stop="20261208155700 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
-<programme start="20261208155700 +0000" stop="20261208162400 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
-<programme start="20261208162400 +0000" stop="20261208165100 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
-<programme start="20261208165100 +0000" stop="20261208171600 +0000" channel="adult_swim_bolivia"><title lang="es">Haikyu!!</title></programme>
-<programme start="20261208171600 +0000" stop="20261208174100 +0000" channel="adult_swim_bolivia"><title lang="es">Haikyu!!</title></programme>
-<programme start="20261208174100 +0000" stop="20261208180500 +0000" channel="adult_swim_bolivia"><title lang="es">Blue Lock</title></programme>
-<programme start="20261208180500 +0000" stop="20261208182900 +0000" channel="adult_swim_bolivia"><title lang="es">Blue Lock</title></programme>
-<programme start="20261208182900 +0000" stop="20261208185600 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Daima</title></programme>
-<programme start="20261208185600 +0000" stop="20261208192100 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
-<programme start="20261208192100 +0000" stop="20261208194700 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
-<programme start="20261208194700 +0000" stop="20261208201300 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
-<programme start="20261208201300 +0000" stop="20261208203800 +0000" channel="adult_swim_bolivia"><title lang="es">Justice League</title></programme>
-<programme start="20261208203800 +0000" stop="20261208210200 +0000" channel="adult_swim_bolivia"><title lang="es">Justicia joven</title></programme>
-<programme start="20261208210200 +0000" stop="20261208212600 +0000" channel="adult_swim_bolivia"><title lang="es">Beware the Batman</title></programme>
-<programme start="20261208212600 +0000" stop="20261208215000 +0000" channel="adult_swim_bolivia"><title lang="es">Haikyu!!</title></programme>
-<programme start="20261208215000 +0000" stop="20261208221500 +0000" channel="adult_swim_bolivia"><title lang="es">Haikyu!!</title></programme>
-<programme start="20261208221500 +0000" stop="20261208224200 +0000" channel="adult_swim_bolivia"><title lang="es">Blue Lock</title></programme>
-<programme start="20261208224200 +0000" stop="20261208230900 +0000" channel="adult_swim_bolivia"><title lang="es">Blue Lock</title></programme>
-<programme start="20261208230900 +0000" stop="20261208233500 +0000" channel="adult_swim_bolivia"><title lang="es">Justice League</title></programme>
-<programme start="20261208233500 +0000" stop="20261209000100 +0000" channel="adult_swim_bolivia"><title lang="es">Justicia joven</title></programme>
-<programme start="20261209000100 +0000" stop="20261209002700 +0000" channel="adult_swim_bolivia"><title lang="es">Batman The Brave and the Bold</title></programme>
-<programme start="20261209002700 +0000" stop="20261209005300 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Daima</title></programme>
-<programme start="20261209005300 +0000" stop="20261209011800 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
-<programme start="20261209011800 +0000" stop="20261209014500 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
-<programme start="20261209014500 +0000" stop="20261209020800 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
-<programme start="20261209020800 +0000" stop="20261209023300 +0000" channel="adult_swim_bolivia"><title lang="es">Jujutsu Kaisen</title></programme>
-<programme start="20261209023300 +0000" stop="20261209025800 +0000" channel="adult_swim_bolivia"><title lang="es">Frieren Beyond Journey&apos;s End</title></programme>
-<programme start="20261209025800 +0000" stop="20261209032100 +0000" channel="adult_swim_bolivia"><title lang="es">Spy x Family</title></programme>
-<programme start="20261209032100 +0000" stop="20261209034400 +0000" channel="adult_swim_bolivia"><title lang="es">Solo Leveling</title></programme>
-<programme start="20261209034400 +0000" stop="20261209040900 +0000" channel="adult_swim_bolivia"><title lang="es">The Apothecary Diaries</title></programme>
-<programme start="20261209040900 +0000" stop="20261209043500 +0000" channel="adult_swim_bolivia"><title lang="es">Dan Da Dan</title></programme>
-<programme start="20261209043500 +0000" stop="20261209050100 +0000" channel="adult_swim_bolivia"><title lang="es">Rick &amp; Morty</title></programme>
 <programme start="20261209043500 +0000" stop="20261209050100 +0000" channel="adult_swim_bolivia"><title lang="es">Rick &amp; Morty</title></programme>
 <programme start="20261209050100 +0000" stop="20261209052500 +0000" channel="adult_swim_bolivia"><title lang="es">Rick &amp; Morty</title></programme>
 <programme start="20261209052500 +0000" stop="20261209054700 +0000" channel="adult_swim_bolivia"><title lang="es">Rooster Fighter</title></programme>
@@ -174,4 +113,65 @@
 <programme start="20261211000100 +0000" stop="20261211002700 +0000" channel="adult_swim_bolivia"><title lang="es">Batman The Brave and the Bold</title></programme>
 <programme start="20261211002700 +0000" stop="20261211005300 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Daima</title></programme>
 <programme start="20261211005300 +0000" stop="20261211011800 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
+<programme start="20261211011800 +0000" stop="20261211014500 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
+<programme start="20261211014500 +0000" stop="20261211020800 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
+<programme start="20261211020800 +0000" stop="20261211023300 +0000" channel="adult_swim_bolivia"><title lang="es">Jujutsu Kaisen</title></programme>
+<programme start="20261211023300 +0000" stop="20261211025800 +0000" channel="adult_swim_bolivia"><title lang="es">Frieren Beyond Journey&apos;s End</title></programme>
+<programme start="20261211025800 +0000" stop="20261211032100 +0000" channel="adult_swim_bolivia"><title lang="es">Spy x Family</title></programme>
+<programme start="20261211032100 +0000" stop="20261211034400 +0000" channel="adult_swim_bolivia"><title lang="es">Solo Leveling</title></programme>
+<programme start="20261211034400 +0000" stop="20261211040900 +0000" channel="adult_swim_bolivia"><title lang="es">The Apothecary Diaries</title></programme>
+<programme start="20261211040900 +0000" stop="20261211043500 +0000" channel="adult_swim_bolivia"><title lang="es">Dan Da Dan</title></programme>
+<programme start="20261211043500 +0000" stop="20261211050100 +0000" channel="adult_swim_bolivia"><title lang="es">Rick &amp; Morty</title></programme>
+<programme start="20261211043500 +0000" stop="20261211050100 +0000" channel="adult_swim_bolivia"><title lang="es">Rick &amp; Morty</title></programme>
+<programme start="20261211050100 +0000" stop="20261211052500 +0000" channel="adult_swim_bolivia"><title lang="es">Rick &amp; Morty</title></programme>
+<programme start="20261211052500 +0000" stop="20261211054700 +0000" channel="adult_swim_bolivia"><title lang="es">Rooster Fighter</title></programme>
+<programme start="20261211054700 +0000" stop="20261211060100 +0000" channel="adult_swim_bolivia"><title lang="es">Smiling Friends</title></programme>
+<programme start="20261211060100 +0000" stop="20261211061500 +0000" channel="adult_swim_bolivia"><title lang="es">Smiling Friends</title></programme>
+<programme start="20261211061500 +0000" stop="20261211064000 +0000" channel="adult_swim_bolivia"><title lang="es">Harley Quinn</title></programme>
+<programme start="20261211064000 +0000" stop="20261211070600 +0000" channel="adult_swim_bolivia"><title lang="es">Comando de criaturas</title></programme>
+<programme start="20261211070600 +0000" stop="20261211073200 +0000" channel="adult_swim_bolivia"><title lang="es">Black Clover</title></programme>
+<programme start="20261211073200 +0000" stop="20261211074400 +0000" channel="adult_swim_bolivia"><title lang="es">Robot chicken</title></programme>
+<programme start="20261211074400 +0000" stop="20261211075800 +0000" channel="adult_swim_bolivia"><title lang="es">Robot chicken</title></programme>
+<programme start="20261211075800 +0000" stop="20261211082200 +0000" channel="adult_swim_bolivia"><title lang="es">Rick &amp; Morty</title></programme>
+<programme start="20261211082200 +0000" stop="20261211084400 +0000" channel="adult_swim_bolivia"><title lang="es">Rick &amp; Morty</title></programme>
+<programme start="20261211084400 +0000" stop="20261211090800 +0000" channel="adult_swim_bolivia"><title lang="es">Common Side Effects</title></programme>
+<programme start="20261211090800 +0000" stop="20261211092200 +0000" channel="adult_swim_bolivia"><title lang="es">Smiling Friends</title></programme>
+<programme start="20261211092200 +0000" stop="20261211093400 +0000" channel="adult_swim_bolivia"><title lang="es">Smiling Friends</title></programme>
+<programme start="20261211093400 +0000" stop="20261211100000 +0000" channel="adult_swim_bolivia"><title lang="es">Bravest Warriors</title></programme>
+<programme start="20261211100000 +0000" stop="20261211102400 +0000" channel="adult_swim_bolivia"><title lang="es">Teen titans</title></programme>
+<programme start="20261211102400 +0000" stop="20261211104800 +0000" channel="adult_swim_bolivia"><title lang="es">Teen titans</title></programme>
+<programme start="20261211104800 +0000" stop="20261211111000 +0000" channel="adult_swim_bolivia"><title lang="es">Justicia joven</title></programme>
+<programme start="20261211111000 +0000" stop="20261211113400 +0000" channel="adult_swim_bolivia"><title lang="es">Justicia joven</title></programme>
+<programme start="20261211113400 +0000" stop="20261211120000 +0000" channel="adult_swim_bolivia"><title lang="es">Naruto</title></programme>
+<programme start="20261211120000 +0000" stop="20261211122600 +0000" channel="adult_swim_bolivia"><title lang="es">Naruto</title></programme>
+<programme start="20261211122600 +0000" stop="20261211125300 +0000" channel="adult_swim_bolivia"><title lang="es">Naruto</title></programme>
+<programme start="20261211125300 +0000" stop="20261211132000 +0000" channel="adult_swim_bolivia"><title lang="es">Beware the Batman</title></programme>
+<programme start="20261211132000 +0000" stop="20261211134700 +0000" channel="adult_swim_bolivia"><title lang="es">Batman The Animated Series</title></programme>
+<programme start="20261211134700 +0000" stop="20261211141200 +0000" channel="adult_swim_bolivia"><title lang="es">Batman The Brave and the Bold</title></programme>
+<programme start="20261211141200 +0000" stop="20261211143900 +0000" channel="adult_swim_bolivia"><title lang="es">Justice League</title></programme>
+<programme start="20261211143900 +0000" stop="20261211150500 +0000" channel="adult_swim_bolivia"><title lang="es">Bravest Warriors</title></programme>
+<programme start="20261211150500 +0000" stop="20261211153100 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Daima</title></programme>
+<programme start="20261211153100 +0000" stop="20261211155700 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
+<programme start="20261211155700 +0000" stop="20261211162400 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
+<programme start="20261211162400 +0000" stop="20261211165100 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
+<programme start="20261211165100 +0000" stop="20261211171600 +0000" channel="adult_swim_bolivia"><title lang="es">Haikyu!!</title></programme>
+<programme start="20261211171600 +0000" stop="20261211174100 +0000" channel="adult_swim_bolivia"><title lang="es">Haikyu!!</title></programme>
+<programme start="20261211174100 +0000" stop="20261211180500 +0000" channel="adult_swim_bolivia"><title lang="es">Blue Lock</title></programme>
+<programme start="20261211180500 +0000" stop="20261211182900 +0000" channel="adult_swim_bolivia"><title lang="es">Blue Lock</title></programme>
+<programme start="20261211182900 +0000" stop="20261211185600 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Daima</title></programme>
+<programme start="20261211185600 +0000" stop="20261211192100 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
+<programme start="20261211192100 +0000" stop="20261211194700 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
+<programme start="20261211194700 +0000" stop="20261211201300 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
+<programme start="20261211201300 +0000" stop="20261211203800 +0000" channel="adult_swim_bolivia"><title lang="es">Justice League</title></programme>
+<programme start="20261211203800 +0000" stop="20261211210200 +0000" channel="adult_swim_bolivia"><title lang="es">Justicia joven</title></programme>
+<programme start="20261211210200 +0000" stop="20261211212600 +0000" channel="adult_swim_bolivia"><title lang="es">Beware the Batman</title></programme>
+<programme start="20261211212600 +0000" stop="20261211215000 +0000" channel="adult_swim_bolivia"><title lang="es">Haikyu!!</title></programme>
+<programme start="20261211215000 +0000" stop="20261211221500 +0000" channel="adult_swim_bolivia"><title lang="es">Haikyu!!</title></programme>
+<programme start="20261211221500 +0000" stop="20261211224200 +0000" channel="adult_swim_bolivia"><title lang="es">Blue Lock</title></programme>
+<programme start="20261211224200 +0000" stop="20261211230900 +0000" channel="adult_swim_bolivia"><title lang="es">Blue Lock</title></programme>
+<programme start="20261211230900 +0000" stop="20261211233500 +0000" channel="adult_swim_bolivia"><title lang="es">Justice League</title></programme>
+<programme start="20261211233500 +0000" stop="20261212000100 +0000" channel="adult_swim_bolivia"><title lang="es">Justicia joven</title></programme>
+<programme start="20261212000100 +0000" stop="20261212002700 +0000" channel="adult_swim_bolivia"><title lang="es">Batman The Brave and the Bold</title></programme>
+<programme start="20261212002700 +0000" stop="20261212005300 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Daima</title></programme>
+<programme start="20261212005300 +0000" stop="20261212011800 +0000" channel="adult_swim_bolivia"><title lang="es">Dragon Ball Z</title></programme>
 </tv>
