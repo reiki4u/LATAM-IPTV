@@ -6,9 +6,9 @@ Bienvenido al Repositorio comunitario para actualizar EPG Y LISTAS FREE de canal
 
 ## **Lo que SI encontrarás:**
 
-### Biblioteca de iconos para canales IPTV
+# Biblioteca de iconos para canales IPTV
 ### Lista con canales IPTV FREE en Japonés/Español/Latino
-### Canales nacionales, variedad, series, anime y de peliculas.
+# Canales nacionales, variedad, series, anime y de peliculas.
 ### Lista de canales emparejados con una EPG propia.
 ### EPG propio autogenerado por su servidor y con aportes de la comunidad para los canales de la lista.
 ### Las listas de reproducción contienen logos de los canales oficiales y otros creados por la comunidad hosteados publicamente.
